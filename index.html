@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav>
+            <h2>MyProfile</h2>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">Tentang Saya</a></li>
+                <li><a href="#pendidikan">Pendidikan</a></li>
+                <li><a href="#hobi">Hobi</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#project">Project</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home -->
+    <section id="home" class="home">
+        <div class="home-text">
+            <h3>HALO, SELAMAT DATANG!</h3>
+            <h1>Saya <span>Firly Alhuda Irawan Pane</span></h1>
+            <p>
+                Selamat datang di website profil pribadi saya.
+                Website ini berisi informasi singkat mengenai
+                data diri saya, pendidikan, hobi, dan kontak.
+            </p>
+            <a href="#about" class="btn">Tentang Saya</a>
+        </div>
+
+        <div class="home-image">
+            <img src="images/foto_profile.jpg"
+                 alt="Foto Profil Saya">
+        </div>
+    </section>
+
+    <!-- Tentang Saya -->
+    <section id="about" class="section">
+        <h2>Tentang Saya</h2>
+        <p>
+            Perkenalkan, nama saya <b>Firly Alhuda Irawan Pane</b>.
+            Saya adalah seorang mahasiswa yang sedang
+            menempuh pendidikan di perguruan tinggi.
+            Saya memiliki ketertarikan dalam bidang teknologi
+            dan senang mempelajari hal-hal baru.
+        </p>
+
+        <div class="biodata">
+            <p><b>Nama:</b> Firly Alhuda Irawan Pane</p>
+            <p><b>Tempat, Tanggal Lahir:</b> Tangerang, 14 September 2006</p>
+            <p><b>Alamat:</b> Cikande City</p>
+            <p><b>Status:</b> Mahasiswa</p>
+        </div>
+    </section>
+
+    <!-- Pendidikan -->
+    <section id="pendidikan" class="section">
+        <h2>Riwayat Pendidikan</h2>
+
+        <div class="card-container">
+            <div class="card">
+                <h3>SD</h3>
+                <p>SDN CIMASUK</p>
+            </div>
+
+            <div class="card">
+                <h3>SMP</h3>
+                <p>SMPN 1 CIKANDE</p>
+            </div>
+
+            <div class="card">
+                <h3>SMA</h3>
+                <p>SMAN 1 CIKANDE</p>
+            </div>
+
+            <div class="card">
+                <h3>Universitas</h3>
+                <p>UNIVERSITAS PAMULANG KAMPUS SERANG</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hobi -->
+    <section id="hobi" class="section">
+        <h2>Hobi Saya</h2>
+
+        <div class="card-container">
+            <div class="card">
+                <h3>🎵 Musik</h3>
+                <p>Saya senang mendengarkan musik.</p>
+            </div>
+
+            <div class="card">
+                <h3>🎮 Gaming</h3>
+                <p>Saya suka bermain game di waktu luang.</p>
+            </div>
+
+            <div class="card">
+                <h3>🏸 Olahraga</h3>
+                <p>Saya senang bermain badminton</p>
+            </div>
+        </div>
+    </section>
+
+<!-- Skills -->
+<section id="skills" class="section">
+    <h2>Kemampuan Saya</h2>
+    <p>Berikut beberapa kemampuan yang sedang saya pelajari dan kembangkan.</p>
+
+    <div class="card-container">
+        <div class="card">
+            <h3>HTML</h3>
+            <p>Mempelajari dasar pembuatan struktur website.</p>
+        </div>
+
+        <div class="card">
+            <h3>CSS</h3>
+            <p>Mengatur tampilan dan desain halaman website.</p>
+        </div>
+
+        <div class="card">
+            <h3>JavaScript</h3>
+            <p>Membuat website menjadi lebih interaktif.</p>
+        </div>
+
+        <div class="card">
+            <h3>Flutter</h3>
+            <p>Mempelajari pembuatan aplikasi mobile.</p>
+        </div>
+    </div>
+</section>
+
+
+<!-- Portfolio / Projects -->
+<section id="projects" class="section">
+    <h2>Project Saya</h2>
+    <p>Berikut beberapa project yang pernah saya buat.</p>
+
+    <div class="project-container">
+
+        <div class="project-card">
+            <img src="images/website-profile.png"
+                 alt="Website Profil Diri"
+                 onclick="bukaPopup(this)">
+            <div class="project-info">
+                <h3>Website Profil Diri</h3>
+                <p>Website pribadi yang berisi informasi dan biodata saya.</p>
+                <span>HTML, CSS</span>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <img src="images/sembakoku.png"
+                 alt="Website SembakoKu"
+                 onclick="bukaPopup(this)">
+            <div class="project-info">
+                <h3>Website SembakoKu</h3>
+                <p>Website toko sembako untuk menampilkan produk dan informasi toko.</p>
+                <span>HTML, CSS, JavaScript</span>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <img src="images/catatan-keuangan.png"
+                 alt="Aplikasi Catatan Keuangan"
+                 onclick="bukaPopup(this)">
+            <div class="project-info">
+                <h3>Aplikasi Catatan Keuangan</h3>
+                <p>Aplikasi untuk mencatat pemasukan dan pengeluaran.</p>
+                <span>Flutter, SQLite</span>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <img src="images/cinetix.png"
+                 alt="Aplikasi Pemesan Tiket"
+                 onclick="bukaPopup(this)">
+            <div class="project-info">
+                <h3>Aplikasi Cinetix</h3>
+                <p>Aplikasi pemesanan tiket bioskop dan pemilihan kursi.</p>
+                <span>Flutter, SQLite</span>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <img src="images/kasir_onells.png"
+                 alt="Aplikasi Kasir Onells Care"
+                 onclick="bukaPopup(this)">
+            <div class="project-info">
+                <h3>Aplikasi Kasir Onells Care</h3>
+                <p>Aplikasi kasir untuk memesan jasa cuci sepatu, tas dan helm</p>
+                <span>Html, Script js, CSS</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+    <!-- Kontak -->
+    <section id="kontak" class="section">
+        <h2>Kontak Saya</h2>
+        <p>Jika ingin mengenal saya lebih jauh, silakan hubungi saya.</p>
+
+        <div class="contact-info">
+            <p>Email: huda@gmail.com</p>
+            <p>Instagram: @ly.hudaa</p>
+            <p>WhatsApp: 081398038283</p>
+        </div>
+
+        <button onclick="hubungiWhatsApp()" class="btn">
+            Klik Saya
+        </button>
+    </section>
+
+    <!-- Popup Foto Proyek -->
+<div id="popup-foto" class="popup-foto" onclick="tutupPopup()">
+    <span class="popup-close">&times;</span>
+    <img id="popup-gambar" src="" alt="Foto Proyek">
+</div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 My Personal Profile. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

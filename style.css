@@ -1,0 +1,316 @@
+
+/* Pengaturan dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f8fc;
+    color: #333;
+}
+
+/* Navbar */
+header {
+    background-color: #00d0ff;
+    padding: 18px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: white;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+}
+
+nav ul li a:hover {
+    color: #8ecbff;
+}
+
+/* Home */
+.home {
+    min-height: 500px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 50px 8%;
+    gap: 30px;
+}
+
+.home-text {
+    max-width: 500px;
+}
+
+.home-text h3 {
+    color: #3979b7;
+    margin-bottom: 15px;
+}
+
+.home-text h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.home-text span {
+    color: #3979b7;
+}
+
+.home-text p {
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.home-image img {
+    width: 270px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 5px solid white;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    background-color: #3979b7;
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #24476b;
+}
+
+/* Semua Section */
+.section {
+    padding: 65px 10%;
+    text-align: center;
+}
+
+.section h2 {
+    color: #24476b;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+.section p {
+    line-height: 1.8;
+}
+
+/* Biodata */
+.biodata {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 25px;
+    text-align: left;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.biodata p {
+    margin: 10px 0;
+}
+
+/* Card */
+.card-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    padding: 25px;
+    width: 220px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #3979b7;
+    margin-bottom: 12px;
+}
+
+.card p {
+    font-size: 14px;
+}
+
+/* Kontak */
+.contact-info {
+    margin: 20px 0;
+}
+
+/* Footer */
+footer {
+    background-color: #24476b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
+
+/* Tampilan HP */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .home {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .home-text h1 {
+        font-size: 30px;
+    }
+
+    .home-image img {
+        width: 220px;
+        height: 260px;
+    }
+}
+
+
+/* Portfolio Projects */
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+    text-align: left;
+}
+
+.project-card {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+}
+
+.project-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.project-info {
+    padding: 20px;
+}
+
+.project-info h3 {
+    color: #24476b;
+    margin-bottom: 10px;
+}
+
+.project-info p {
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.project-info span {
+    display: inline-block;
+    background-color: #e1efff;
+    color: #24476b;
+    padding: 7px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+@media (max-width: 768px) {
+    .project-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Popup Foto Proyek */
+.popup-foto {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.9);
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.popup-foto img {
+    max-width: 90%;
+    max-height: 85vh;
+    object-fit: contain;
+    border-radius: 12px;
+    animation: zoomFoto 0.3s ease;
+}
+
+.popup-close {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: white;
+    font-size: 45px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.popup-close:hover {
+    color: #8ec5ff;
+}
+
+.project-card img {
+    cursor: pointer;
+}
+
+@keyframes zoomFoto {
+    from {
+        transform: scale(0.7);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
